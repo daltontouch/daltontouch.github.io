@@ -292,8 +292,8 @@ a:hover {
   padding: 0;
 }
 
-.roles li {
-  padding: 0.7rem 0;
+.roles > li {
+  padding: 0.7rem 0 1rem;
   border-top: 1px solid rgba(20, 18, 16, 0.14);
 }
 
@@ -303,8 +303,35 @@ a:hover {
   color: var(--ink);
 }
 
-.role-copy {
+.role,
+.team {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 1rem;
+}
+
+.dates {
+  font-size: 0.9rem;
+  font-weight: 400;
   color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.team {
+  margin: 0.85rem 0 0.35rem;
+  font-weight: 600;
+}
+
+.role-copy {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.role-copy li + li {
+  margin-top: 0.3rem;
 }
 
 .school {
@@ -321,14 +348,18 @@ a:hover {
 }
 
 .quiet-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--muted);
   font-weight: 500;
   text-underline-offset: 0.2em;
+  text-decoration-line: underline;
   text-decoration-color: rgba(20, 18, 16, 0.28);
 }
 
 .quiet-link:hover {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .reach {
@@ -464,7 +495,14 @@ a:hover {
 }
 
 @media (max-width: 719px) {
-  .hero-action .mail-btn {
+  .hero-action .mail-btn,
+  .links li:first-child,
+  .links .mail-btn {
     flex-basis: 100%;
+  }
+
+  .role,
+  .team {
+    flex-direction: column;
   }
 }
