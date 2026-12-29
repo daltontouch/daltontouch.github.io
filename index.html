@@ -13,9 +13,14 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <nav class="site-bar" aria-label="Site">
-    <a class="site-bar-name" href="#main">Dalton Touchberry</a>
-    <a class="site-bar-mail" href="mailto:dalton@daltontouch.com">dalton@daltontouch.com</a>
+  <nav class="site-header" aria-label="Site">
+    <a class="site-header-name" href="#">Dalton Touchberry</a>
+    <ul class="site-header-links">
+      <li><a href="https://www.linkedin.com/in/dalton-touchberry">LinkedIn</a></li>
+      <li><a href="https://github.com/daltontouch">GitHub</a></li>
+      <li><a href="https://photos.daltontouch.com">Photography</a></li>
+      <li class="site-header-mail"><a href="mailto:dalton@daltontouch.com">dalton@daltontouch.com</a></li>
+    </ul>
   </nav>
 
   <header class="hero wrap">
@@ -26,8 +31,6 @@
         <p class="lede">Georgia Tech Computer Science, 2019. Full-time Software Engineer since 2020, building and shipping enterprise web applications and cloud services at GEICO and Chevron.</p>
         <p class="hero-action">
           <a class="mail-btn" href="mailto:dalton@daltontouch.com">dalton@daltontouch.com</a>
-          <a class="quiet-link" href="https://www.linkedin.com/in/dalton-touchberry" aria-label="LinkedIn profile">LinkedIn</a>
-          <a class="quiet-link" href="https://github.com/daltontouch" aria-label="GitHub profile">GitHub</a>
         </p>
       </div>
       <figure class="hero-photo">
@@ -59,21 +62,7 @@
     <h2 class="section-label" id="reach-heading">Contact</h2>
     <ul class="links">
       <li><a class="mail-btn" href="mailto:dalton@daltontouch.com">dalton@daltontouch.com</a></li>
-      <li><a class="quiet-link" href="https://www.linkedin.com/in/dalton-touchberry" aria-label="LinkedIn profile">LinkedIn</a></li>
-      <li><a class="quiet-link" href="https://github.com/daltontouch" aria-label="GitHub profile">GitHub</a></li>
-      <li><a class="quiet-link" href="https://photos.daltontouch.com" aria-label="Photography portfolio">Photography</a></li>
     </ul>
   </footer>
-
-  <script>
-    (function () {
-      var barPoint = 48;
-      var onScroll = function () {
-        document.body.classList.toggle("is-scrolled", window.scrollY > barPoint);
-      };
-      onScroll();
-      window.addEventListener("scroll", onScroll, { passive: true });
-    })();
-  </script>
 </body>
 </html>
