@@ -1,0 +1,9 @@
+node_modules/
+
+# Impeccable docs, skill and local settings
+PRODUCT.md
+DESIGN.md
+.impeccable/
+.claude/skills/impeccable/
+.claude/agents/impeccable-*.md
+.claude/settings.local.json

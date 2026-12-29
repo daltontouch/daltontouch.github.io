@@ -154,7 +154,17 @@ a:hover {
 }
 
 .hero-action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.35rem;
   margin: 1.35rem 0 0;
+}
+
+.hero-action .quiet-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .mail-btn {
@@ -209,12 +219,6 @@ a:hover {
   font-style: italic;
   color: var(--accent-on-dark);
 }
-
-/* .case-grid > .case-grid-solution:last-child {
-  margin-top: 0.35rem;
-  padding-top: 1rem;
-  /* border-top: 1px solid rgba(243, 239, 230, 0.16); */
-} */
 
 .section-label {
   margin: 0 0 0.65rem;
@@ -389,5 +393,11 @@ a:hover {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+@media (max-width: 719px) {
+  .hero-action .mail-btn {
+    flex-basis: 100%;
   }
 }
